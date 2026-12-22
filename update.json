@@ -1,8 +1,8 @@
 {
- "version": "1.8.0",
- "file": "PUCV-Inventory-1.8.0.exe",
- "size": 81359777,
- "sha256": "ee34d91d0882963d8408622f0a9e00548ac43a8f545b133666b1e26835db5848",
- "notes": "Chat con fotos, documentos, voz y emoji (Chat with photos, documents, voice and emoji)",
- "sig": "jTB1kGRx2xNOmkXezo-XHT2YxrKpbx4IUVXXEEyHO-zGJSLa1ql5nj2e88gLzeDzb-KgPB4fUXKydflsouoeyw"
+ "version": "1.9.0",
+ "file": "PUCV-Inventory-1.9.0.exe",
+ "size": 82505279,
+ "sha256": "d503952a7e08d80aee4d4d201a08943e592feb3cb82ee916b880b8afa36efa9f",
+ "notes": "Traducción, grupos, borrar mensajes, en línea y escribiendo, PIN nuevo (Translation, groups, delete messages, online and typing, new PIN)",
+ "sig": "DH1J1d1EouLpSXrRSxAcgxi2fviWpNXCnx9_hu7igYrIeRpuCLAuITQVbGHN6qqozk_Sccfbag12JLL8CMCSHA"
 }

@@ -5,3 +5,5 @@ Update files for the inventory app of one antenna laboratory. The app reads them
 Archivos de actualización de la app de inventario de un laboratorio de antenas. La app los lee sola; no hay nada que instalar desde aquí. Necesita un código de activación y no es un servicio público.
 
 About the app: https://antennalaboratory.blogspot.com
+
+`translate/`: language files of the chat translator (Firefox Translations models by Mozilla, unchanged, Mozilla Public License 2.0: https://github.com/mozilla/firefox-translations-models). The app needs them; keep them in every release.
