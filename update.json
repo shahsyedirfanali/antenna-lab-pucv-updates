@@ -1,0 +1,8 @@
+{
+ "version": "1.5.1",
+ "file": "PUCV-Inventory-1.5.1.exe",
+ "size": 81339488,
+ "sha256": "0d95fffa67f0872ab401adedf04f0b8c0d2d6c603821ba93dbd94d745575ccfa",
+ "notes": "Sin menú de roles; muestra quién está usando la app (No role menu; shows who is signed in)",
+ "sig": "ltxrLQIShEXVWtKDld4qe7PtEh_LYlr4eeZ1VpVr9eaF8OgykS0xVT3V5axdsFOV8GkdJJAZX6DjF_5ZcPMoVA"
+}
