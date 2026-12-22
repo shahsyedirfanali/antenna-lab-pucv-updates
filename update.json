@@ -1,8 +1,8 @@
 {
- "version": "1.6.0",
- "file": "PUCV-Inventory-1.6.0.exe",
- "size": 81347413,
- "sha256": "5bfca0ce35ced13fe43b0fbc0d4ca4f21f74a441ab67b2e89c16f9057e331c0f",
- "notes": "Chat, Excel completo en Drive y papelera de 30 días (Chat, full Excel in Drive and 30-day recycle bin)",
- "sig": "t04b9sBZX9Ou2VQTjGVbmXKv-TJMUxr30b25OjVXf8iEOm6RCMT6cyXfsEoKrJmADXhqhL1CciZijJTKRIQW3w"
+ "version": "1.7.0",
+ "file": "PUCV-Inventory-1.7.0.exe",
+ "size": 81352534,
+ "sha256": "a735c45ea6e244487548d2dbea91adabd0d8640dcb520c49fc08e51487470ec6",
+ "notes": "Invitados: ver el inventario y conversar en una página web (Guests: see the inventory and chat in a web page)",
+ "sig": "Ofxig1g7IKvlPMTyM4M6Zb30vS4K98FGsogcFMjAOKRBBYPCYnRv_6gRUxYfGXqkbH4XTvlikBrdFj9f3Oej7g"
 }
