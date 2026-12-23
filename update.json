@@ -1,8 +1,8 @@
 {
- "version": "2.0.0",
- "file": "PUCV-Inventory-2.0.0.exe",
- "size": 82519602,
- "sha256": "e8df8c6884b955c6b67ca413597397058aca192d359beb6a632d08c4fd323692",
- "notes": "Inventario desde el móvil y aviso por correo (Inventory from your phone, and email alerts)",
- "sig": "j9oN4ot1FiHV_-96nl1Is_bc1YpMcW9J_TXuNUfux1KnOyHqBfzrSaoO6fFQtblcqLihrAtUebY00kx08PYTBg"
+ "version": "2.1.0",
+ "file": "PUCV-Inventory-2.1.0.exe",
+ "size": 82522280,
+ "sha256": "2b784b22e982eec686aa21cfc51a5cdd64e4415f14f65c008c1dd74ebd8b3791",
+ "notes": "Funciona sin internet, invitados a toda hora y cambios del móvil en Drive (Works without internet, guests at any time, phone changes in Drive)",
+ "sig": "98Hm1Rt7e5tEIF2DPLJpTha3yN51Bts6yZcrDkYng4QAcCEjDoJ4-kUUJ_A20onkqiuRALVxy47SgTGWDnECHg"
 }
