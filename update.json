@@ -1,8 +1,8 @@
 {
- "version": "2.1.1",
- "file": "PUCV-Inventory-2.1.1.exe",
- "size": 82521771,
- "sha256": "696b7c71dd8bfa1ef3e29a4d5457124369df25aed154a689380c8ca6cbeef049",
- "notes": "Enlaces cortos, copiar enlace y una sola dirección para entrar (Short links, copy link and one sign-in address)",
- "sig": "FggGMgp6WZc_AkGvVP_X9TvbDepOQIej8gX30YmV5lZszm_sK__DuMUv3WDM78AdNVW5uzd79MhoMIy3yOTjHg"
+ "version": "2.2.0",
+ "file": "PUCV-Inventory-2.2.0.exe",
+ "size": 82524365,
+ "sha256": "eeb28ed8565cbbcbfb98c5c76e2e1b65287ef3d26a6143f6d138a52a48cea140",
+ "notes": "Avisos de mensajes nuevos en el móvil y en Windows (Notifications of new messages on the phone and in Windows)",
+ "sig": "KXLmOMR2HSN6s-VYACOpFIYHFwq1bEhxyV1vw0aBsBA7-rQe1ZyeokpCKnrgG0Og2KFS9QiEXBREmuMZ2CoBCw"
 }
