@@ -1,8 +1,8 @@
 {
- "version": "2.2.0",
- "file": "PUCV-Inventory-2.2.0.exe",
- "size": 82524365,
- "sha256": "eeb28ed8565cbbcbfb98c5c76e2e1b65287ef3d26a6143f6d138a52a48cea140",
- "notes": "Avisos de mensajes nuevos en el móvil y en Windows (Notifications of new messages on the phone and in Windows)",
- "sig": "KXLmOMR2HSN6s-VYACOpFIYHFwq1bEhxyV1vw0aBsBA7-rQe1ZyeokpCKnrgG0Og2KFS9QiEXBREmuMZ2CoBCw"
+ "version": "2.2.1",
+ "file": "PUCV-Inventory-2.2.1.exe",
+ "size": 82525489,
+ "sha256": "0bc42eb77e36995ab3e702b0fc2d0b86d781d7cb82d810634c856a4d3f3a0872",
+ "notes": "Un solo estado por persona y menú para elegirlo (One status per person, and a menu to choose it)",
+ "sig": "NI1a9_eTQe1Tq408L-_ewBX0yXbHfe8mcrpDww1qT1xFLz7wz9oZb6Bchofz4yEpP_b1oo8zWreWx2pUJvl74A"
 }
