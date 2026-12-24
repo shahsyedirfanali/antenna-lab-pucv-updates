@@ -1,8 +1,8 @@
 {
- "version": "2.2.1",
- "file": "PUCV-Inventory-2.2.1.exe",
- "size": 82525489,
- "sha256": "0bc42eb77e36995ab3e702b0fc2d0b86d781d7cb82d810634c856a4d3f3a0872",
- "notes": "Un solo estado por persona y menú para elegirlo (One status per person, and a menu to choose it)",
- "sig": "NI1a9_eTQe1Tq408L-_ewBX0yXbHfe8mcrpDww1qT1xFLz7wz9oZb6Bchofz4yEpP_b1oo8zWreWx2pUJvl74A"
+ "version": "2.3.0",
+ "file": "PUCV-Inventory-2.3.0.exe",
+ "size": 82562091,
+ "sha256": "9ae68d43d3a1831fcf6ea656a74a9e4c684cf3612f97047d18e2ac5dd3e62382",
+ "notes": "Chats privados, grupos, marcas de leído y foto de perfil (Private chats, groups, read marks and profile photo)",
+ "sig": "X3Cwnhdip_pBtvi5jqePZl7seWJcTpCJaSOUPfCxM8El572kuWJuILTVliJ36blilHs5AywlQlw_ZaR093dmUw"
 }
