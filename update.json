@@ -1,8 +1,8 @@
 {
- "version": "2.4.1",
- "file": "PUCV-Inventory-2.4.1.exe",
- "size": 82567925,
- "sha256": "a14b183b2ddb6cf5203066e50ed203fa6ebb5eff31515f207c7f475e85206e82",
- "notes": "Eliminar ítems y crear categorías desde el móvil (Delete items and add categories from the phone)",
- "sig": "hUwMLeQpPPBJhrSvUUFXaQBCs2_XJaFVcjui6qh1M-PO5st_bk1Ub7f-1rnZSn2UMFtscSx4RrttNE7Z6IQO9g"
+ "version": "2.5.0",
+ "file": "PUCV-Inventory-2.5.0.exe",
+ "size": 82572666,
+ "sha256": "61e1d8b4c56fa48f4d9e99121ee610b81ae950c1ece9820481d69896ab0d51ad",
+ "notes": "Préstamos con cantidad, lista de personas y devolución por persona (Loans with quantity, borrower list and return by person)",
+ "sig": "2c7cAOTPMm-g4U3rg-jquaQKVGOdOC_y_HAAyenzp5yXljNFkm56L3PsyqMjUbFMZwwSVOofSSJxxmQShXuHxg"
 }
