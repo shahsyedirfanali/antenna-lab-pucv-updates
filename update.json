@@ -1,8 +1,8 @@
 {
- "version": "2.5.0",
- "file": "PUCV-Inventory-2.5.0.exe",
- "size": 82572666,
- "sha256": "61e1d8b4c56fa48f4d9e99121ee610b81ae950c1ece9820481d69896ab0d51ad",
- "notes": "Préstamos con cantidad, lista de personas y devolución por persona (Loans with quantity, borrower list and return by person)",
- "sig": "2c7cAOTPMm-g4U3rg-jquaQKVGOdOC_y_HAAyenzp5yXljNFkm56L3PsyqMjUbFMZwwSVOofSSJxxmQShXuHxg"
+ "version": "2.6.0",
+ "file": "PUCV-Inventory-2.6.0.exe",
+ "size": 82578647,
+ "sha256": "4ddb8bfe900b52e2618e201a3b3cf90e9a9dbb3b8a050f261439f59da566b3ab",
+ "notes": "Avisos de préstamos atrasados y foto de lo dañado (Overdue loan reminders and photo of damage)",
+ "sig": "6FeAjy1sl7ndM9UZhEHQbALL364ywFH2c-LuqZz3REE3_cYtVNvY40kNBaP7vHGa47yC4p6ocgrGESeM4vqOKQ"
 }
