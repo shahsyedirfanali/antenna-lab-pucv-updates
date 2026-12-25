@@ -1,8 +1,8 @@
 {
- "version": "2.6.0",
- "file": "PUCV-Inventory-2.6.0.exe",
- "size": 82578647,
- "sha256": "4ddb8bfe900b52e2618e201a3b3cf90e9a9dbb3b8a050f261439f59da566b3ab",
- "notes": "Avisos de préstamos atrasados y foto de lo dañado (Overdue loan reminders and photo of damage)",
- "sig": "6FeAjy1sl7ndM9UZhEHQbALL364ywFH2c-LuqZz3REE3_cYtVNvY40kNBaP7vHGa47yC4p6ocgrGESeM4vqOKQ"
+ "version": "2.7.0",
+ "file": "PUCV-Inventory-2.7.0.exe",
+ "size": 82582803,
+ "sha256": "719e4e71940b80c3cf69c2f355be53a0fc3a34f6de8ddef95c2d3f88e891e87e",
+ "notes": "Fotos de ítems y lugares, y modo organizar en el móvil (Photos of items and places, and organizing mode on the phone)",
+ "sig": "yxSeWKhb0uVeGzR9ddjcg5-uIMdl7JH3Op0iuhJ9c3a0wWSBE7tT_FWts4vAYgo5IkZTEZUT9HekWmX0BMokhw"
 }
